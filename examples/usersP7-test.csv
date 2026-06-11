@@ -1,0 +1,7 @@
+SamAccountName,GivenName,Surname,OU,Group,Password
+jdupont,Jean,Dupont,Administratifs,GG_Administratifs,
+mleroy,Marie,Leroy,Infirmiers,GG_Infirmiers,
+pmartin,Paul,Martin,Medecins,GG_Medecins,
+sthomas,Sophie,Thomas,Direction,GG_Direction,Ch@ngeMoi2026!
+lbernard,Lucas,Bernard,Etudiants-Stagiaires,GG_Stagiaires,
+adubois,Alice,Dubois,AdminSys,GG_AdminSys,
